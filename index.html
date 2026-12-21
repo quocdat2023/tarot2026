@@ -1,0 +1,1938 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arcana Tarot — Bàn Trải Nhung 78 Lá</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            velvet: {
+              deep: '#07060f',
+              mid: '#120e24',
+              soft: '#1b1535',
+            },
+            gold: {
+              light: '#f5dca0',
+              DEFAULT: '#d4af37',
+              dark: '#967218',
+            },
+            parchment: '#f0e9d6',
+          },
+          fontFamily: {
+            display: ['"Cinzel"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            gold: '0 0 28px rgba(212, 175, 55, 0.28)',
+            candle: '0 0 90px rgba(212, 175, 55, 0.16)',
+            card: '0 14px 34px rgba(0, 0, 0, 0.72)',
+            magic: '0 0 40px rgba(168, 85, 247, 0.35), 0 0 80px rgba(212, 175, 55, 0.18)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Google Fonts: Cinzel, Cormorant Garamond & Be Vietnam Pro -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet" />
+
+  <style>
+    :root {
+      --gold: #d4af37;
+      --gold-light: #f5dca0;
+      --magic-purple: #a855f7;
+      --magic-blue: #60a5fa;
+      --magic-teal: #2dd4bf;
+
+      /* ===== CON TRỎ ĐŨA PHÉP ELDER WAND 3D (SVG NHÚNG TRỰC TIẾP) ===== */
+      --wand-cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 128 128' fill='none'%3E%3Cdefs%3E%3ClinearGradient id='wc' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%232a1a10'/%3E%3Cstop offset='25%25' stop-color='%236e4b34'/%3E%3Cstop offset='42%25' stop-color='%23a87c5a'/%3E%3Cstop offset='60%25' stop-color='%235c3c28'/%3E%3Cstop offset='100%25' stop-color='%23190e08'/%3E%3C/linearGradient%3E%3ClinearGradient id='gc' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%233d3116'/%3E%3Cstop offset='30%25' stop-color='%23c9b272'/%3E%3Cstop offset='48%25' stop-color='%23f7e7b4'/%3E%3Cstop offset='72%25' stop-color='%239e8546'/%3E%3Cstop offset='100%25' stop-color='%23332710'/%3E%3C/linearGradient%3E%3CradialGradient id='nb' cx='35%25' cy='30%25' r='70%25'%3E%3Cstop offset='0%25' stop-color='%238f6647'/%3E%3Cstop offset='48%25' stop-color='%234d311f'/%3E%3Cstop offset='100%25' stop-color='%231c110a'/%3E%3C/radialGradient%3E%3CradialGradient id='tg' cx='50%25' cy='50%25' r='50%25'%3E%3Cstop offset='0%25' stop-color='%23fffef0'/%3E%3Cstop offset='50%25' stop-color='%23f5dca0' stop-opacity='0.75'/%3E%3Cstop offset='100%25' stop-color='%23a855f7' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cg transform='rotate(45 64 64)'%3E%3Cpath d='M-8 62.6 L14 61.9 L34 61.1 L56 60.3 L78 59.4 L96 58.6 L112 58.8 L124 56.2 L124 71.8 L112 69.2 L96 69.4 L78 68.6 L56 67.7 L34 66.9 L14 66.1 L-8 65.4 Z' fill='url(%23wc)' stroke='%23160c07' stroke-width='0.9'/%3E%3Cellipse cx='14' cy='64' rx='4.2' ry='3.2' fill='url(%23nb)' stroke='%231a0f09' stroke-width='0.7'/%3E%3Cellipse cx='33' cy='64' rx='5.5' ry='4.2' fill='url(%23nb)' stroke='%231a0f09' stroke-width='0.75'/%3E%3Cellipse cx='55' cy='64' rx='6.6' ry='5.1' fill='url(%23nb)' stroke='%231a0f09' stroke-width='0.8'/%3E%3Crect x='74.5' y='59' width='9.8' height='10' rx='1.2' fill='url(%23gc)' stroke='%23241a0b' stroke-width='0.7'/%3E%3Cpath d='M77.4 61 L79 67 M80.8 60.8 L80.8 67.2 M80.8 63 L82.6 64.2' stroke='%23261b0b' stroke-width='0.75' stroke-linecap='round'/%3E%3Cellipse cx='94' cy='64' rx='9' ry='7.4' fill='url(%23nb)' stroke='%23160c07' stroke-width='0.9'/%3E%3Cellipse cx='114.5' cy='64' rx='6.4' ry='5.6' fill='url(%23nb)' stroke='%23160c07' stroke-width='0.85'/%3E%3Cpath d='M119.5 60 L127.5 55.6 Q128.5 64 127.5 72.4 L119.5 68 Z' fill='url(%23wc)' stroke='%23140a05' stroke-width='0.9'/%3E%3Ccircle cx='-8.2' cy='64' r='6.5' fill='url(%23tg)'/%3E%3Ccircle cx='-8.2' cy='64' r='1.9' fill='%23fffef2'/%3E%3C/g%3E%3C/svg%3E") 3 3, auto;
+      --wand-cursor-pointer: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='46' viewBox='0 0 128 128' fill='none'%3E%3Cdefs%3E%3ClinearGradient id='wc' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%232a1a10'/%3E%3Cstop offset='25%25' stop-color='%237d563b'/%3E%3Cstop offset='42%25' stop-color='%23bf8f69'/%3E%3Cstop offset='60%25' stop-color='%235c3c28'/%3E%3Cstop offset='100%25' stop-color='%23190e08'/%3E%3C/linearGradient%3E%3ClinearGradient id='gc' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%233d3116'/%3E%3Cstop offset='30%25' stop-color='%23d8c07c'/%3E%3Cstop offset='48%25' stop-color='%23fff5cc'/%3E%3Cstop offset='72%25' stop-color='%239e8546'/%3E%3Cstop offset='100%25' stop-color='%23332710'/%3E%3C/linearGradient%3E%3CradialGradient id='nb' cx='35%25' cy='30%25' r='70%25'%3E%3Cstop offset='0%25' stop-color='%23a67855'/%3E%3Cstop offset='48%25' stop-color='%234d311f'/%3E%3Cstop offset='100%25' stop-color='%231c110a'/%3E%3C/radialGradient%3E%3CradialGradient id='tg' cx='50%25' cy='50%25' r='50%25'%3E%3Cstop offset='0%25' stop-color='%23ffffff'/%3E%3Cstop offset='45%25' stop-color='%23f5dca0' stop-opacity='0.9'/%3E%3Cstop offset='100%25' stop-color='%23a855f7' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cg transform='rotate(45 64 64)'%3E%3Cpath d='M-8 62.6 L14 61.9 L34 61.1 L56 60.3 L78 59.4 L96 58.6 L112 58.8 L124 56.2 L124 71.8 L112 69.2 L96 69.4 L78 68.6 L56 67.7 L34 66.9 L14 66.1 L-8 65.4 Z' fill='url(%23wc)' stroke='%23f5dca0' stroke-opacity='0.65' stroke-width='0.95'/%3E%3Cellipse cx='14' cy='64' rx='4.2' ry='3.2' fill='url(%23nb)' stroke='%231a0f09' stroke-width='0.7'/%3E%3Cellipse cx='33' cy='64' rx='5.5' ry='4.2' fill='url(%23nb)' stroke='%231a0f09' stroke-width='0.75'/%3E%3Cellipse cx='55' cy='64' rx='6.6' ry='5.1' fill='url(%23nb)' stroke='%231a0f09' stroke-width='0.8'/%3E%3Crect x='74.5' y='59' width='9.8' height='10' rx='1.2' fill='url(%23gc)' stroke='%23241a0b' stroke-width='0.7'/%3E%3Cpath d='M77.4 61 L79 67 M80.8 60.8 L80.8 67.2 M80.8 63 L82.6 64.2' stroke='%23261b0b' stroke-width='0.75' stroke-linecap='round'/%3E%3Cellipse cx='94' cy='64' rx='9' ry='7.4' fill='url(%23nb)' stroke='%23160c07' stroke-width='0.9'/%3E%3Cellipse cx='114.5' cy='64' rx='6.4' ry='5.6' fill='url(%23nb)' stroke='%23160c07' stroke-width='0.85'/%3E%3Cpath d='M119.5 60 L127.5 55.6 Q128.5 64 127.5 72.4 L119.5 68 Z' fill='url(%23wc)' stroke='%23140a05' stroke-width='0.9'/%3E%3Ccircle cx='-8.2' cy='64' r='9' fill='url(%23tg)'/%3E%3Ccircle cx='-8.2' cy='64' r='2.3' fill='%23ffffff'/%3E%3C/g%3E%3C/svg%3E") 3 3, pointer;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #07060f;
+      color: #f0e9d6;
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Bàn trải nhung xanh đen tím sâu + ánh nến vàng kim + ma thuật */
+    .velvet-table {
+      background:
+        radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.15) 0%, transparent 42%),
+        radial-gradient(circle at 14% 22%, rgba(88, 54, 152, 0.22) 0%, transparent 44%),
+        radial-gradient(circle at 86% 24%, rgba(212, 175, 55, 0.11) 0%, transparent 40%),
+        radial-gradient(circle at 50% 88%, rgba(28, 22, 58, 0.65) 0%, transparent 62%),
+        linear-gradient(180deg, #07060f 0%, #120e24 52%, #07060f 100%);
+    }
+
+    /* Áp dụng con trỏ đũa phép toàn trang */
+    body,
+    body *,
+    canvas,
+    .magic-aura,
+    .fairy-dust,
+    .rune-glyph {
+      cursor: var(--wand-cursor) !important;
+    }
+
+    button,
+    a,
+    .fan-card,
+    .picked-card,
+    .deck-stack,
+    .hud-chip,
+    .list-filter-chip,
+    [role="button"],
+    [role="listbox"] .fan-card {
+      cursor: var(--wand-cursor-pointer) !important;
+    }
+
+    /* ===== HIỆU ỨNG PHÉP THUẬT ===== */
+    @keyframes candleFlicker {
+      0%, 100% {
+        opacity: 0.45;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 0.72;
+        transform: scale(1.06);
+      }
+    }
+
+    .candle-glow {
+      animation: candleFlicker 6s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes magicAuraSpin {
+      0% {
+        transform: rotate(0deg) scale(1);
+        opacity: 0.35;
+      }
+      50% {
+        transform: rotate(180deg) scale(1.08);
+        opacity: 0.55;
+      }
+      100% {
+        transform: rotate(360deg) scale(1);
+        opacity: 0.35;
+      }
+    }
+
+    .magic-aura {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      width: 900px;
+      height: 900px;
+      margin: -450px 0 0 -450px;
+      border-radius: 50%;
+      background: conic-gradient(from 0deg,
+          transparent 0deg,
+          rgba(168, 85, 247, 0.08) 60deg,
+          rgba(212, 175, 55, 0.12) 120deg,
+          transparent 180deg,
+          rgba(96, 165, 250, 0.08) 240deg,
+          rgba(212, 175, 55, 0.10) 300deg,
+          transparent 360deg);
+      filter: blur(60px);
+      animation: magicAuraSpin 24s linear infinite;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    @keyframes fairyDustFloat {
+      0%, 100% {
+        transform: translateY(0) translateX(0) scale(1);
+        opacity: 0.25;
+      }
+      25% {
+        transform: translateY(-28px) translateX(12px) scale(1.25);
+        opacity: 0.55;
+      }
+      50% {
+        transform: translateY(-12px) translateX(-18px) scale(0.9);
+        opacity: 0.35;
+      }
+      75% {
+        transform: translateY(-36px) translateX(8px) scale(1.15);
+        opacity: 0.6;
+      }
+    }
+
+    .fairy-dust {
+      position: fixed;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 0;
+      background: radial-gradient(circle, rgba(245, 220, 160, 0.9) 0%, rgba(212, 175, 55, 0.4) 40%, transparent 70%);
+      animation: fairyDustFloat 9s ease-in-out infinite;
+      filter: blur(0.5px);
+    }
+
+    @keyframes runeFloat {
+      0%, 100% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0.35;
+      }
+      50% {
+        transform: translateY(-14px) rotate(8deg);
+        opacity: 0.7;
+      }
+    }
+
+    .rune-glyph {
+      position: absolute;
+      font-family: 'Cinzel', serif;
+      color: rgba(245, 220, 160, 0.45);
+      text-shadow: 0 0 12px rgba(212, 175, 55, 0.6), 0 0 28px rgba(168, 85, 247, 0.35);
+      pointer-events: none;
+      animation: runeFloat 7s ease-in-out infinite;
+      user-select: none;
+    }
+
+    .hud-glass {
+      background: linear-gradient(145deg, rgba(20, 16, 40, 0.84), rgba(10, 8, 22, 0.92));
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(212, 175, 55, 0.26);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hud-glass::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 60%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(245, 220, 160, 0.08), transparent);
+      animation: hudSheen 7s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes hudSheen {
+      0%, 60% { left: -120%; }
+      100% { left: 220%; }
+    }
+
+    /* ================= LÁ BÀI 3D FLIP MƯỢT ================= */
+    .perspective-1200 {
+      perspective: 1400px;
+      transform-style: preserve-3d;
+    }
+
+    .card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      will-change: transform;
+      transform: translateZ(0) rotateY(0deg) scale(1);
+      transition: transform 1.05s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .picked-card:hover .card-inner:not(.is-flipped):not(.is-flipping) {
+      transform: translateY(-6px) rotateX(4deg) rotateY(-5deg) scale(1.02);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .card-inner.is-flipping {
+      animation: cardFlipArc 1.08s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .card-inner.is-flipped {
+      transform: translateZ(0) rotateY(180deg) scale(1);
+    }
+
+    @keyframes cardFlipArc {
+      0% {
+        transform: translateZ(0) translateY(0) rotateY(0deg) rotateX(0deg) scale(1);
+      }
+      38% {
+        transform: translateZ(48px) translateY(-18px) rotateY(78deg) rotateX(5deg) scale(1.055);
+      }
+      76% {
+        transform: translateZ(24px) translateY(-6px) rotateY(164deg) rotateX(-2deg) scale(1.02);
+      }
+      100% {
+        transform: translateZ(0) translateY(0) rotateY(180deg) rotateX(0deg) scale(1);
+      }
+    }
+
+    .card-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 0.95rem;
+      overflow: hidden;
+      transform: translateZ(0);
+    }
+
+    .card-front {
+      transform: rotateY(180deg) translateZ(1px);
+    }
+
+    /* Vệt ánh kim quét qua mặt trước khi lật */
+    .card-front::after {
+      content: '';
+      position: absolute;
+      inset: -10%;
+      background: linear-gradient(
+        115deg,
+        transparent 32%,
+        rgba(245, 220, 160, 0.06) 45%,
+        rgba(255, 250, 225, 0.38) 50%,
+        rgba(168, 85, 247, 0.14) 56%,
+        transparent 68%
+      );
+      transform: translateX(-140%) skewX(-18deg);
+      pointer-events: none;
+      opacity: 0;
+    }
+
+    .card-inner.is-sweep .card-front::after {
+      opacity: 1;
+      animation: foilSweep 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards;
+    }
+
+    @keyframes foilSweep {
+      0% { transform: translateX(-140%) skewX(-18deg); }
+      100% { transform: translateX(160%) skewX(-18deg); }
+    }
+
+    /* Họa tiết hình học thiêng mặt sau lá bài */
+    .card-back-art {
+      background:
+        radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.14) 0%, transparent 56%),
+        radial-gradient(circle at 30% 20%, rgba(168, 85, 247, 0.12) 0%, transparent 50%),
+        radial-gradient(circle at 70% 80%, rgba(96, 165, 250, 0.08) 0%, transparent 50%),
+        linear-gradient(145deg, #1b1538 0%, #0e0b20 55%, #080614 100%);
+      border: 1px solid rgba(212, 175, 55, 0.58);
+      box-shadow: inset 0 0 0 4px rgba(10, 8, 22, 0.9), inset 0 0 0 5px rgba(212, 175, 55, 0.32), 0 12px 26px rgba(0, 0, 0, 0.72);
+    }
+
+    .card-back-art::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: radial-gradient(circle at 50% 50%, rgba(245, 220, 160, 0.15), transparent 70%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+      pointer-events: none;
+    }
+
+    .fan-card:hover .card-back-art::after,
+    .picked-card:hover .card-back-art::after {
+      opacity: 1;
+    }
+
+    /* ================= GIAI ĐOẠN 1: RIFFLE SHUFFLE ================= */
+    .deck-stack {
+      position: relative;
+      width: 148px;
+      height: 248px;
+      perspective: 1000px;
+    }
+
+    @media (min-width: 640px) {
+      .deck-stack {
+        width: 174px;
+        height: 292px;
+      }
+    }
+
+    .stack-card {
+      position: absolute;
+      inset: 0;
+      border-radius: 0.95rem;
+      transition: transform 0.35s ease, opacity 0.35s ease;
+    }
+
+    @keyframes riffleLeft {
+      0% { transform: translateX(0) rotate(0deg) translateY(0); }
+      30% { transform: translateX(-115%) rotate(-12deg) translateY(-10px); }
+      62% { transform: translateX(-18%) rotate(-3deg) translateY(-22px); }
+      100% { transform: translateX(0) rotate(0deg) translateY(0); }
+    }
+
+    @keyframes riffleRight {
+      0% { transform: translateX(0) rotate(0deg) translateY(0); }
+      30% { transform: translateX(115%) rotate(12deg) translateY(-10px); }
+      62% { transform: translateX(18%) rotate(3deg) translateY(-22px); }
+      100% { transform: translateX(0) rotate(0deg) translateY(0); }
+    }
+
+    .is-riffle .stack-card.left-wing {
+      animation: riffleLeft 0.78s cubic-bezier(0.32, 0.04, 0.25, 1) var(--delay, 0s) both;
+    }
+
+    .is-riffle .stack-card.right-wing {
+      animation: riffleRight 0.78s cubic-bezier(0.32, 0.04, 0.25, 1) var(--delay, 0s) both;
+    }
+
+    @keyframes shuffleGlow {
+      0%, 100% {
+        box-shadow: 0 0 30px rgba(212, 175, 55, 0.25), 0 0 60px rgba(168, 85, 247, 0.12);
+      }
+      50% {
+        box-shadow: 0 0 55px rgba(245, 220, 160, 0.55), 0 0 100px rgba(168, 85, 247, 0.3);
+      }
+    }
+
+    .is-riffle .stack-card:last-child {
+      animation: riffleRight 0.78s cubic-bezier(0.32, 0.04, 0.25, 1) var(--delay, 0s) both, shuffleGlow 0.78s ease-in-out;
+    }
+
+    /* ================= GIAI ĐOẠN 2: DẢI QUẠT 78 LÁ ================= */
+    .fan-scroll-wrap {
+      overflow-x: auto;
+      overflow-y: visible;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(212, 175, 55, 0.45) rgba(7, 6, 15, 0.6);
+      -webkit-overflow-scrolling: touch;
+      padding: 46px 36px 28px;
+    }
+
+    .fan-scroll-wrap::-webkit-scrollbar {
+      height: 7px;
+    }
+
+    .fan-scroll-wrap::-webkit-scrollbar-track {
+      background: rgba(12, 10, 26, 0.7);
+      border-radius: 9999px;
+    }
+
+    .fan-scroll-wrap::-webkit-scrollbar-thumb {
+      background: rgba(212, 175, 55, 0.42);
+      border-radius: 9999px;
+    }
+
+    .fan-track {
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      min-width: max-content;
+      margin: 0 auto;
+      height: 196px;
+    }
+
+    @media (min-width: 768px) {
+      .fan-track {
+        height: 224px;
+      }
+    }
+
+    .fan-card {
+      position: relative;
+      width: 96px;
+      height: 162px;
+      margin-left: -68px;
+      border-radius: 0.7rem;
+      flex-shrink: 0;
+      transform-origin: bottom center;
+      transform: translateY(var(--arc-y, 0px)) rotate(var(--arc-r, 0deg));
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, opacity 0.25s ease, filter 0.25s ease;
+    }
+
+    .fan-card:first-child {
+      margin-left: 0;
+    }
+
+    @media (min-width: 768px) {
+      .fan-card {
+        width: 112px;
+        height: 188px;
+        margin-left: -94px;
+      }
+    }
+
+    .fan-card:hover,
+    .fan-card:focus-visible {
+      z-index: 90 !important;
+      transform: translateY(calc(var(--arc-y, 0px) - 34px)) rotate(0deg) scale(1.09);
+      box-shadow: 0 0 26px rgba(245, 220, 160, 0.65), 0 0 50px rgba(168, 85, 247, 0.35), 0 18px 34px rgba(0, 0, 0, 0.85);
+      filter: brightness(1.16);
+      outline: none;
+    }
+
+    .fan-card.is-picked {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-90px) scale(0.8);
+    }
+
+    @keyframes slotArrive {
+      0% {
+        opacity: 0;
+        transform: translateY(48px) scale(0.82);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .slot-arrived {
+      animation: slotArrive 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes subtlePulseGold {
+      0%, 100% {
+        box-shadow: 0 0 20px rgba(212, 175, 55, 0.26), 0 0 40px rgba(168, 85, 247, 0.10);
+      }
+      50% {
+        box-shadow: 0 0 36px rgba(245, 220, 160, 0.48), 0 0 70px rgba(168, 85, 247, 0.22);
+      }
+    }
+
+    .revealed-glow {
+      animation: subtlePulseGold 4s ease-in-out infinite;
+    }
+
+    @keyframes flipBurst {
+      0% {
+        opacity: 0;
+        transform: scale(0.6);
+      }
+      40% {
+        opacity: 0.9;
+        transform: scale(1.15);
+      }
+      100% {
+        opacity: 0;
+        transform: scale(1.6);
+      }
+    }
+
+    .flip-burst {
+      position: absolute;
+      inset: -20%;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(245, 220, 160, 0.55) 0%, rgba(168, 85, 247, 0.25) 35%, transparent 70%);
+      pointer-events: none;
+      animation: flipBurst 0.7s ease-out both;
+      z-index: 5;
+    }
+
+    .list-filter-chip {
+      border: 1px solid transparent;
+      color: rgba(240, 233, 214, 0.65);
+    }
+
+    .list-filter-chip:hover {
+      color: #f5dca0;
+      border-color: rgba(212, 175, 55, 0.35);
+    }
+
+    .list-filter-chip.is-active {
+      background: rgba(212, 175, 55, 0.22);
+      color: #f5dca0;
+      border-color: rgba(212, 175, 55, 0.5);
+    }
+
+    .btn-magic {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-magic::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -60%;
+      width: 40%;
+      height: 200%;
+      background: linear-gradient(90deg, transparent, rgba(245, 220, 160, 0.25), transparent);
+      transform: rotate(25deg);
+      transition: left 0.6s ease;
+      pointer-events: none;
+    }
+
+    .btn-magic:hover::after {
+      left: 130%;
+    }
+
+    @keyframes starTwinkle {
+      0%, 100% {
+        opacity: 0.25;
+        transform: scale(0.85);
+      }
+      50% {
+        opacity: 0.9;
+        transform: scale(1.15);
+      }
+    }
+
+    .header-star {
+      position: absolute;
+      color: #f5dca0;
+      animation: starTwinkle 3s ease-in-out infinite;
+      pointer-events: none;
+      text-shadow: 0 0 10px rgba(212, 175, 55, 0.8);
+    }
+
+    @keyframes titleGlow {
+      0%, 100% {
+        filter: drop-shadow(0 0 14px rgba(212, 175, 55, 0.35));
+      }
+      50% {
+        filter: drop-shadow(0 0 28px rgba(245, 220, 160, 0.65)) drop-shadow(0 0 50px rgba(168, 85, 247, 0.25));
+      }
+    }
+
+    .title-glow {
+      animation: titleGlow 5s ease-in-out infinite;
+    }
+
+    @keyframes magicPulse {
+      0%, 100% {
+        box-shadow: 0 0 18px rgba(212, 175, 55, 0.3), 0 0 36px rgba(168, 85, 247, 0.12);
+      }
+      50% {
+        box-shadow: 0 0 32px rgba(245, 220, 160, 0.55), 0 0 64px rgba(168, 85, 247, 0.28);
+      }
+    }
+
+    .btn-pulse-magic {
+      animation: magicPulse 3.5s ease-in-out infinite;
+    }
+
+    @keyframes wandSparkle {
+      0%, 100% {
+        filter: drop-shadow(0 0 2px rgba(245, 220, 160, 0.4));
+      }
+      50% {
+        filter: drop-shadow(0 0 6px rgba(245, 220, 160, 0.9)) drop-shadow(0 0 12px rgba(168, 85, 247, 0.6));
+      }
+    }
+
+    .fan-card:hover {
+      animation: wandSparkle 1.2s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .candle-glow,
+      .magic-aura,
+      .fairy-dust,
+      .rune-glyph,
+      .title-glow,
+      .btn-pulse-magic,
+      .revealed-glow,
+      .hud-glass::before,
+      .header-star,
+      .card-inner.is-flipping,
+      .card-front::after {
+        animation: none !important;
+      }
+      .card-inner {
+        transition: transform 0.25s ease !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="velvet-table relative selection:bg-gold/30 selection:text-gold-light">
+
+  <!-- Hào quang ma thuật xoay chậm -->
+  <div class="magic-aura" aria-hidden="true"></div>
+
+  <!-- Starlight Canvas nền hạt bụi sao trôi chậm -->
+  <canvas id="starCanvas" class="fixed inset-0 z-0 pointer-events-none" aria-hidden="true"></canvas>
+
+  <!-- Canvas vệt bụi ánh sáng từ đầu đũa phép -->
+  <canvas id="wandTrailCanvas" class="fixed inset-0 z-[9999] pointer-events-none" aria-hidden="true"></canvas>
+
+  <!-- Ánh nến vàng kim phía trên bàn -->
+  <div
+    class="candle-glow fixed -top-32 left-1/2 -translate-x-1/2 w-[540px] h-[340px] rounded-full bg-gold/20 blur-[95px] z-0"
+    aria-hidden="true"></div>
+
+  <!-- Bụi tiên bay lơ lửng (JS render) -->
+  <div id="fairyDustContainer" class="fixed inset-0 z-0 pointer-events-none" aria-hidden="true"></div>
+
+  <!-- Rune bay lượn quanh header (JS render) -->
+  <div id="runeContainer" class="fixed inset-0 z-0 pointer-events-none" aria-hidden="true"></div>
+
+  <!-- Toast thông báo (không dùng alert) -->
+  <div id="toast"
+    class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
+    <div
+      class="hud-glass border-gold/50 text-gold-light px-4 py-2.5 rounded-xl shadow-gold text-xs sm:text-sm flex items-center gap-2">
+      <span>✦</span>
+      <span id="toastText">Đã sao chép</span>
+    </div>
+  </div>
+
+  <!-- Khung nội dung chính -->
+  <div class="relative z-10 max-w-6xl mx-auto px-3 sm:px-6 py-4 sm:py-6 flex flex-col min-h-screen gap-5">
+
+    <!-- Header tối giản + ma thuật -->
+    <header class="text-center space-y-1.5 pt-1 relative">
+      <span class="header-star text-xs" style="top: -4px; left: 18%; animation-delay: 0s;">✦</span>
+      <span class="header-star text-[10px]" style="top: 8px; right: 16%; animation-delay: 1.2s;">✧</span>
+      <span class="header-star text-[9px]" style="bottom: 0; left: 12%; animation-delay: 2.1s;">✶</span>
+      <span class="header-star text-[11px]" style="top: -2px; right: 24%; animation-delay: 0.7s;">✦</span>
+
+      <h1
+        class="font-display text-3xl sm:text-5xl font-semibold tracking-[0.14em] text-transparent bg-clip-text bg-gradient-to-r from-gold-light via-gold to-gold-dark title-glow">
+        ARCANA TAROT
+      </h1>
+      <p class="font-serif italic text-sm sm:text-base text-parchment/70 tracking-wide">
+        Tĩnh tâm đặt câu hỏi • Tự tay xào & bốc từ bộ bài 78 lá
+      </p>
+    </header>
+
+    <!-- Floating HUD Toolbar -->
+    <nav
+      class="hud-glass rounded-2xl p-2.5 sm:p-3 shadow-card flex flex-wrap items-center justify-center gap-2 sm:gap-3 mx-auto max-w-full"
+      aria-label="Thanh điều khiển">
+      <div class="inline-flex items-center p-1 rounded-xl bg-velvet-deep/80 border border-gold/20" id="hudDeckGroup"
+        role="group" aria-label="Nguồn bài">
+        <button type="button" data-deck="all"
+          class="hud-chip px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-medium transition-all">78 lá</button>
+        <button type="button" data-deck="major"
+          class="hud-chip px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-medium transition-all">22 Major</button>
+        <button type="button" data-deck="minor"
+          class="hud-chip px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-medium transition-all">56 Minor</button>
+      </div>
+
+      <div class="inline-flex items-center p-1 rounded-xl bg-velvet-deep/80 border border-gold/20" id="hudCountGroup"
+        role="group" aria-label="Số lá bốc">
+        <button type="button" data-count="1"
+          class="hud-chip px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-medium transition-all">1 lá</button>
+        <button type="button" data-count="3"
+          class="hud-chip px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-medium transition-all">3 lá</button>
+        <button type="button" data-count="5"
+          class="hud-chip px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-medium transition-all">5 lá</button>
+      </div>
+
+      <button id="btnToggleReversed" type="button"
+        class="px-3 py-1.5 rounded-xl border text-xs font-medium transition-all flex items-center gap-1.5">
+        <span class="w-1.5 h-1.5 rounded-full bg-current"></span>
+        <span id="reversedLabel">Lá ngược: Bật</span>
+      </button>
+
+      <button id="btnToggleSound" type="button"
+        class="px-3 py-1.5 rounded-xl border border-gold/25 bg-velvet-deep/75 text-parchment/75 hover:text-gold-light hover:border-gold/50 text-xs font-medium transition-all flex items-center gap-1.5"
+        aria-label="Bật hoặc tắt âm thanh">
+        <span id="soundIcon">🔇</span>
+        <span id="soundLabel">Âm thanh: Tắt</span>
+      </button>
+
+      <button id="btnDeckList" type="button"
+        class="px-3 py-1.5 rounded-xl border border-gold/25 bg-velvet-deep/75 text-parchment/75 hover:text-gold-light hover:border-gold/50 text-xs font-medium transition-all flex items-center gap-1.5"
+        aria-label="Xem danh sách các lá bài">
+        <span>🃏</span>
+        <span>Danh sách 78 lá</span>
+      </button>
+    </nav>
+
+    <!-- Chỉ báo 3 giai đoạn -->
+    <div
+      class="flex items-center justify-center gap-2 sm:gap-4 text-[11px] sm:text-xs tracking-wider uppercase text-parchment/45">
+      <span id="step1Badge" class="px-2.5 py-1 rounded-full transition-all">1. Xào bài</span>
+      <span class="text-gold/30">›</span>
+      <span id="step2Badge" class="px-2.5 py-1 rounded-full transition-all">2. Trải quạt & Bốc</span>
+      <span class="text-gold/30">›</span>
+      <span id="step3Badge" class="px-2.5 py-1 rounded-full transition-all">3. Lật bài</span>
+    </div>
+
+    <!-- ==================== VÙNG BÀN TRẢI BÀI CHÍNH ==================== -->
+    <main class="flex-1 flex flex-col justify-center gap-6">
+
+      <!-- KHU VỰC Ô TRẢI BÀI (Hiển thị ở Giai đoạn 2 & 3) -->
+      <section id="pickedSlotsSection" class="hidden flex-col items-center gap-4">
+        <div class="flex flex-wrap items-center justify-center gap-3 text-center">
+          <span id="pickProgressBadge"
+            class="px-3.5 py-1 rounded-full border border-gold/40 bg-gold/10 text-gold-light text-xs font-medium tracking-wide">
+            Đã bốc 0/3 lá
+          </span>
+          <span id="stageInstruction" class="text-xs sm:text-sm text-parchment/75 italic">
+            Chạm vào từng lá trên dải quạt bên dưới để rút
+          </span>
+        </div>
+
+        <div id="pickedSlotsGrid" class="w-full grid gap-4 sm:gap-6 justify-items-center py-2">
+          <!-- Render bởi JS -->
+        </div>
+
+        <div id="revealActions" class="hidden flex-wrap items-center justify-center gap-3 pt-2">
+          <button id="btnFlipAll" type="button"
+            class="btn-magic px-5 py-2.5 rounded-xl bg-gradient-to-r from-gold-dark via-gold to-gold-light text-velvet-deep font-semibold text-sm shadow-gold hover:brightness-110 active:scale-[0.98] transition-all">
+            ✦ Lật tất cả
+          </button>
+          <button id="btnCopyList" type="button" disabled
+            class="px-4 py-2.5 rounded-xl hud-glass border-gold/35 text-gold-light text-sm hover:border-gold disabled:opacity-40 disabled:cursor-not-allowed transition-all">
+            Sao chép danh sách lá
+          </button>
+          <button id="btnNewRound" type="button"
+            class="px-4 py-2.5 rounded-xl border border-white/20 bg-velvet-deep/70 text-parchment/85 hover:text-gold-light hover:border-gold/50 text-sm transition-all">
+            Bốc lại lượt mới
+          </button>
+        </div>
+      </section>
+
+      <!-- GIAI ĐOẠN 1: CHỒNG BÀI XÀO 3D (SHUFFLE) -->
+      <section id="shuffleStage" class="flex flex-col items-center justify-center gap-6 py-4">
+        <div class="relative flex flex-col items-center gap-4">
+          <div id="deckStack" class="deck-stack cursor-pointer" title="Nhấn để xào bài">
+            <!-- Các lá xếp chồng tạo độ dày 3D render bởi JS -->
+          </div>
+          <div class="text-center space-y-1">
+            <p id="shuffleCountText" class="text-xs sm:text-sm text-gold-light/85 tracking-wide">
+              Đã xào <span class="font-semibold text-gold-light">0</span> lần • Sẵn sàng với <span
+                id="deckCountInline">78</span> lá
+            </p>
+            <p class="text-[11px] text-parchment/50 italic">Xào đến khi bạn thấy trực giác sẵn sàng</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-3">
+          <button id="btnShuffle" type="button"
+            class="btn-magic btn-pulse-magic px-6 py-3 rounded-xl hud-glass border-gold/50 text-gold-light font-medium text-sm hover:bg-gold/15 active:scale-[0.98] transition-all shadow-gold flex items-center gap-2">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5" />
+            </svg>
+            <span>Xào bài</span>
+          </button>
+          <button id="btnSpread" type="button"
+            class="btn-magic px-6 py-3 rounded-xl bg-gradient-to-r from-gold-dark via-gold to-gold-light text-velvet-deep font-semibold text-sm hover:brightness-110 active:scale-[0.98] transition-all shadow-gold flex items-center gap-2">
+            <span>Trải bài để bốc</span>
+            <span>→</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- GIAI ĐOẠN 2: DẢI QUẠT 78 LÁ ĐỂ TỰ BỐC -->
+      <section id="fanStage" class="hidden flex-col gap-2">
+        <div id="fanScrollWrap" class="fan-scroll-wrap">
+          <div id="fanTrack" class="fan-track" role="listbox" aria-label="Dải bài trải quạt">
+            <!-- 78 lá render bởi JS -->
+          </div>
+        </div>
+        <div class="flex items-center justify-center gap-4 text-[11px] text-parchment/50">
+          <span>← Kéo ngang trên điện thoại hoặc rê chuột để chọn lá →</span>
+          <button id="btnBackToShuffle" type="button"
+            class="text-gold-light/80 hover:text-gold underline underline-offset-4">
+            Gom bài xào lại
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer gọn gàng -->
+    <footer class="text-center text-[11px] text-parchment/45 py-3 flex flex-wrap items-center justify-center gap-2">
+      <span>Arcana Tarot</span>
+    </footer>
+  </div>
+
+  <!-- ================= MODAL DANH SÁCH 78 LÁ ================= -->
+  <div id="deckListModal" class="fixed inset-0 z-[100] hidden items-center justify-center p-3 sm:p-6">
+    <div id="deckListBackdrop" class="absolute inset-0 bg-black/75 backdrop-blur-sm"></div>
+
+    <div class="relative w-full max-w-5xl max-h-[88vh] hud-glass rounded-2xl shadow-card flex flex-col overflow-hidden">
+      <div class="flex items-center justify-between px-4 sm:px-6 py-3.5 border-b border-gold/25">
+        <div class="flex items-center gap-3">
+          <h2 class="font-display text-lg sm:text-xl tracking-widest text-gold-light">DANH SÁCH 78 LÁ BÀI</h2>
+          <span id="deckListCount"
+            class="text-[11px] px-2 py-0.5 rounded-full bg-gold/15 text-gold-light border border-gold/30">78 lá</span>
+        </div>
+        <button id="btnCloseDeckList" type="button"
+          class="w-9 h-9 rounded-lg border border-gold/30 text-gold-light hover:bg-gold/15 transition-all flex items-center justify-center text-lg"
+          aria-label="Đóng danh sách">✕</button>
+      </div>
+
+      <div class="px-4 sm:px-6 py-2.5 border-b border-white/10 flex flex-wrap items-center gap-2">
+        <button type="button" data-list-filter="all"
+          class="list-filter-chip px-3 py-1 rounded-full text-[11px] font-medium transition-all">Tất cả</button>
+        <button type="button" data-list-filter="Major"
+          class="list-filter-chip px-3 py-1 rounded-full text-[11px] font-medium transition-all">Ẩn Chính</button>
+        <button type="button" data-list-filter="Wands"
+          class="list-filter-chip px-3 py-1 rounded-full text-[11px] font-medium transition-all">Bộ Gậy</button>
+        <button type="button" data-list-filter="Cups"
+          class="list-filter-chip px-3 py-1 rounded-full text-[11px] font-medium transition-all">Bộ Cốc</button>
+        <button type="button" data-list-filter="Swords"
+          class="list-filter-chip px-3 py-1 rounded-full text-[11px] font-medium transition-all">Bộ Kiếm</button>
+        <button type="button" data-list-filter="Pentacles"
+          class="list-filter-chip px-3 py-1 rounded-full text-[11px] font-medium transition-all">Bộ Tiền</button>
+      </div>
+
+      <div id="deckListGrid"
+        class="flex-1 overflow-y-auto px-4 sm:px-6 py-4 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-4">
+        <!-- Render bởi JS -->
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * ARCANA TAROT — Phiên bản phép thuật (Elder Wand 3D + Dust Trail + Smooth Flip)
+     * Kết nối trực tiếp tới https://tarot.vn/giai-y-nghia-78-la-bai-tarot/
+     */
+
+    const TAROT_VN_URL = 'https://tarot.vn/giai-y-nghia-78-la-bai-tarot/';
+    const TAROT_IMG_BASE = 'https://tarot.vn/wp-content/uploads/2014/07/';
+
+    const TAROT_VN_MAP = {
+      m0: { img: 'https://tarot.vn/wp-content/uploads/2014/07/0-Fool-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-fool-trong-tarot/' },
+      m1: { img: 'https://tarot.vn/wp-content/uploads/2014/07/1-Magician-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-magician-trong-tarot/' },
+      m2: { img: 'https://tarot.vn/wp-content/uploads/2014/07/2-High-Priestess-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-high-priestess-trong-tarot/' },
+      m3: { img: 'https://tarot.vn/wp-content/uploads/2014/07/3-Empress-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-empress-trong-tarot/' },
+      m4: { img: 'https://tarot.vn/wp-content/uploads/2014/07/4-Emperor-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-emperor-trong-tarot/' },
+      m5: { img: 'https://tarot.vn/wp-content/uploads/2014/07/5-Hierophant-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-hierophant-trong-tarot/' },
+      m6: { img: 'https://tarot.vn/wp-content/uploads/2014/07/6-Lovers-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-lovers-trong-tarot/' },
+      m7: { img: 'https://tarot.vn/wp-content/uploads/2014/07/7-chariot-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-chariot-trong-tarot/' },
+      m8: { img: 'https://tarot.vn/wp-content/uploads/2014/07/8-Strength-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-strength-trong-tarot/' },
+      m9: { img: 'https://tarot.vn/wp-content/uploads/2014/07/9-Hermit-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-hermit-trong-tarot/' },
+      m10: { img: 'https://tarot.vn/wp-content/uploads/2014/07/10-Wheel-of-Fortune-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-wheel-of-fortune-trong-tarot/' },
+      m11: { img: 'https://tarot.vn/wp-content/uploads/2014/07/11-Justice-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-justice-trong-tarot/' },
+      m12: { img: 'https://tarot.vn/wp-content/uploads/2014/07/12-Hanged-Man-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-hanged-man-trong-tarot/' },
+      m13: { img: 'https://tarot.vn/wp-content/uploads/2014/07/13-Death-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-death-trong-tarot/' },
+      m14: { img: 'https://tarot.vn/wp-content/uploads/2014/07/14-Temperance-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-temperance-trong-tarot/' },
+      m15: { img: 'https://tarot.vn/wp-content/uploads/2014/07/15-Devil-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-devil-trong-tarot/' },
+      m16: { img: 'https://tarot.vn/wp-content/uploads/2014/07/16-Tower-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-tower-trong-tarot/' },
+      m17: { img: 'https://tarot.vn/wp-content/uploads/2014/07/17-Star-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-star-trong-tarot/' },
+      m18: { img: 'https://tarot.vn/wp-content/uploads/2014/07/18-Moon-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-moon-trong-tarot/' },
+      m19: { img: 'https://tarot.vn/wp-content/uploads/2014/07/19-Sun-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-sun-trong-tarot/' },
+      m20: { img: 'https://tarot.vn/wp-content/uploads/2014/07/20-Judgement-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-judgement-trong-tarot/' },
+      m21: { img: 'https://tarot.vn/wp-content/uploads/2014/07/21-World-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-world-trong-tarot/' },
+
+      w1: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Ace-of-Wands-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-ace-wands-trong-tarot/' },
+      w2: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Two-of-Wands-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-2-wands-trong-tarot/' },
+      w3: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Three-of-Wands-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-3-wands-trong-tarot/' },
+      w4: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Four-of-Wands-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-4-wands-trong-tarot/' },
+      w5: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Five-of-Wands-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-5-wands-trong-tarot/' },
+      w6: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Six-of-Wands-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-6-of-wands-trong-tarot/' },
+      w7: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Seven-of-Wands-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-7-wands-trong-tarot/' },
+      w8: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Eight-of-Wands-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-8-wands-trong-tarot/' },
+      w9: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Nine-of-Wands-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-9-wands-trong-tarot/' },
+      w10: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Ten-of-Wands-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-10-wands-trong-tarot/' },
+      w11: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Page-of-Wands-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-page-wands-trong-tarot/' },
+      w12: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Knight-of-Wands-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-knight-wands-trong-tarot/' },
+      w13: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Queen-of-Wands-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-queen-wands-trong-tarot/' },
+      w14: { img: 'https://tarot.vn/wp-content/uploads/2014/10/King-of-Wands-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-king-wands-trong-tarot/' },
+
+      c1: { img: 'https://tarot.vn/wp-content/uploads/2014/09/Ace-of-Cups-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-ace-cups-trong-tarot/' },
+      c2: { img: 'https://tarot.vn/wp-content/uploads/2014/09/Two-of-Cups-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-2-cups-trong-tarot/' },
+      c3: { img: 'https://tarot.vn/wp-content/uploads/2014/09/Three-of-Cups-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-3-cups-trong-tarot/' },
+      c4: { img: 'https://tarot.vn/wp-content/uploads/2014/09/Four-of-Cups-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-4-cups-trong-tarot/' },
+      c5: { img: 'https://tarot.vn/wp-content/uploads/2014/09/Five-of-Cups-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-5-cups-trong-tarot/' },
+      c6: { img: 'https://tarot.vn/wp-content/uploads/2014/09/Six-of-Cups-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-6-cups-trong-tarot/' },
+      c7: { img: 'https://tarot.vn/wp-content/uploads/2014/09/Seven-of-Cups-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-7-cups-trong-tarot/' },
+      c8: { img: 'https://tarot.vn/wp-content/uploads/2014/09/Eight-of-Cups-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-8-cups-trong-tarot/' },
+      c9: { img: 'https://tarot.vn/wp-content/uploads/2014/09/Nine-of-Cups-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-9-cups-trong-tarot/' },
+      c10: { img: 'https://tarot.vn/wp-content/uploads/2014/09/Ten-of-Cups-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-10-cups-trong-tarot/' },
+      c11: { img: 'https://tarot.vn/wp-content/uploads/2014/09/Page-of-Cups-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-page-cups-trong-tarot/' },
+      c12: { img: 'https://tarot.vn/wp-content/uploads/2014/09/Knight-of-Cups-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-knight-cups-trong-tarot/' },
+      c13: { img: 'https://tarot.vn/wp-content/uploads/2014/09/Queen-of-Cups-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-queen-cups-trong-tarot/' },
+      c14: { img: 'https://tarot.vn/wp-content/uploads/2014/09/King-of-Cups-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-king-cups-trong-tarot/' },
+
+      s1: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Ace-of-Swords-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-ace-swords-trong-tarot/' },
+      s2: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Two-of-Swords-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-2-swords-trong-tarot/' },
+      s3: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Three-of-Swords-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-3-swords-trong-tarot/' },
+      s4: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Four-of-Swords-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-4-swords-trong-tarot/' },
+      s5: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Five-of-Swords-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-5-swords-trong-tarot/' },
+      s6: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Six-of-Swords-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-6-of-swords-trong-tarot/' },
+      s7: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Seven-of-Swords-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-7-swords-trong-tarot/' },
+      s8: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Eight-of-Swords-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-8-swords-trong-tarot/' },
+      s9: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Nine-of-Swords-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-9-swords-trong-tarot/' },
+      s10: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Ten-of-Swords-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-10-swords-trong-tarot/' },
+      s11: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Page-of-Swords-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-page-swords-trong-tarot/' },
+      s12: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Knight-of-Swords-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-knight-swords-trong-tarot/' },
+      s13: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Queen-of-Swords-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-queen-swords-trong-tarot/' },
+      s14: { img: 'https://tarot.vn/wp-content/uploads/2014/10/King-of-Swords-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-king-swords-trong-tarot/' },
+
+      p1: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Ace-of-Pentacles-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-ace-pentacles-trong-tarot/' },
+      p2: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Two-of-Pentacles-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-2-of-pentacles-trong-tarot/' },
+      p3: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Three-of-Pentacles-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-3-pentacles-trong-tarot/' },
+      p4: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Four-of-Pentacles-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-4-pentacles-trong-tarot/' },
+      p5: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Five-of-Pentacles-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-5-pentacles-trong-tarot/' },
+      p6: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Six-of-Pentacles-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-6-pentacles-trong-tarot/' },
+      p7: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Seven-of-Pentacles-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-7-pentacles-trong-tarot/' },
+      p8: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Eight-of-Pentacles-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-8-of-pentacles-trong-tarot/' },
+      p9: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Nine-of-Pentacles-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-9-pentacles-trong-tarot/' },
+      p10: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Ten-of-Pentacles-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-10-pentacles-trong-tarot/' },
+      p11: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Page-of-Pentacles-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-page-pentacles-trong-tarot/' },
+      p12: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Knight-of-Pentacles-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-knight-pentacles-trong-tarot/' },
+      p13: { img: 'https://tarot.vn/wp-content/uploads/2014/10/Queen-of-Pentacles-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-queen-pentacles-trong-tarot/' },
+      p14: { img: 'https://tarot.vn/wp-content/uploads/2014/10/King-of-Pentacles-icon.png', url: 'https://tarot.vn/y-nghia-la-bai-king-pentacles-trong-tarot/' }
+    };
+
+    const MINOR_RANK_SLUGS = { A: 'Ace', P: 'Page', N: 'Knight', Q: 'Queen', K: 'King' };
+    const SUIT_UPLOAD_FOLDERS = { Wands: '2014/10', Cups: '2014/09', Swords: '2014/10', Pentacles: '2014/10' };
+
+    function getCardImageUrl(card) {
+      if (TAROT_VN_MAP[card.id]?.img) return TAROT_VN_MAP[card.id].img;
+      if (card.suit === 'Major') return `${TAROT_IMG_BASE}${card.id}-icon.png`;
+      const rankSlug = MINOR_RANK_SLUGS[card.numeral] || card.numeral;
+      const folder = SUIT_UPLOAD_FOLDERS[card.suit] || '2014/07';
+      return `https://tarot.vn/wp-content/uploads/${folder}/${rankSlug}-${card.suit}-icon.png`;
+    }
+
+    function getCardMeaningUrl(card) {
+      return TAROT_VN_MAP[card.id]?.url || TAROT_VN_URL;
+    }
+
+    const SUIT_META = {
+      Major: { vi: 'Ẩn Chính', element: 'Tinh thần', text: 'text-violet-200', border: 'border-violet-400/55', badge: 'bg-violet-500/20 text-violet-200 border border-violet-400/35', bg: 'from-[#26194a] via-[#14102b] to-[#080614]', accent: '#f5dca0' },
+      Wands: { vi: 'Bộ Gậy', element: 'Lửa', text: 'text-amber-200', border: 'border-amber-400/55', badge: 'bg-amber-500/20 text-amber-200 border border-amber-400/35', bg: 'from-[#3a1d10] via-[#1f110d] to-[#0b0706]', accent: '#fbbf24' },
+      Cups: { vi: 'Bộ Cốc', element: 'Nước', text: 'text-cyan-200', border: 'border-cyan-400/55', badge: 'bg-cyan-500/20 text-cyan-200 border border-cyan-400/35', bg: 'from-[#102d3b] via-[#0b1a26] to-[#060c14]', accent: '#67e8f9' },
+      Swords: { vi: 'Bộ Kiếm', element: 'Khí', text: 'text-slate-100', border: 'border-slate-300/55', badge: 'bg-slate-400/20 text-slate-200 border border-slate-300/35', bg: 'from-[#20293b] via-[#111724] to-[#070a10]', accent: '#cbd5e1' },
+      Pentacles: { vi: 'Bộ Tiền', element: 'Đất', text: 'text-emerald-200', border: 'border-emerald-400/55', badge: 'bg-emerald-500/20 text-emerald-200 border border-emerald-400/35', bg: 'from-[#103023] via-[#0b1b15] to-[#060c09]', accent: '#6ee7b7' }
+    };
+
+    const POSITION_LABELS = {
+      1: ['Thông điệp cốt lõi'],
+      3: ['Quá khứ', 'Hiện tại', 'Tương lai'],
+      5: ['Hiện tại', 'Thử thách', 'Nền tảng', 'Quá khứ gần', 'Kết quả']
+    };
+
+    const FULL_DECK = [
+      { id: 'm0', numeral: '0', suit: 'Major', vi: 'Kẻ Khờ', en: 'The Fool' },
+      { id: 'm1', numeral: 'I', suit: 'Major', vi: 'Nhà Ảo Thuật', en: 'The Magician' },
+      { id: 'm2', numeral: 'II', suit: 'Major', vi: 'Nữ Tư Tế', en: 'The High Priestess' },
+      { id: 'm3', numeral: 'III', suit: 'Major', vi: 'Hoàng Hậu', en: 'The Empress' },
+      { id: 'm4', numeral: 'IV', suit: 'Major', vi: 'Hoàng Đế', en: 'The Emperor' },
+      { id: 'm5', numeral: 'V', suit: 'Major', vi: 'Giáo Hoàng', en: 'The Hierophant' },
+      { id: 'm6', numeral: 'VI', suit: 'Major', vi: 'Tình Nhân', en: 'The Lovers' },
+      { id: 'm7', numeral: 'VII', suit: 'Major', vi: 'Cỗ Xe', en: 'The Chariot' },
+      { id: 'm8', numeral: 'VIII', suit: 'Major', vi: 'Sức Mạnh', en: 'Strength' },
+      { id: 'm9', numeral: 'IX', suit: 'Major', vi: 'Ẩn Sĩ', en: 'The Hermit' },
+      { id: 'm10', numeral: 'X', suit: 'Major', vi: 'Bánh Xe Vận Mệnh', en: 'Wheel of Fortune' },
+      { id: 'm11', numeral: 'XI', suit: 'Major', vi: 'Công Lý', en: 'Justice' },
+      { id: 'm12', numeral: 'XII', suit: 'Major', vi: 'Kẻ Treo Ngược', en: 'The Hanged Man' },
+      { id: 'm13', numeral: 'XIII', suit: 'Major', vi: 'Cái Chết', en: 'Death' },
+      { id: 'm14', numeral: 'XIV', suit: 'Major', vi: 'Tiết Chế', en: 'Temperance' },
+      { id: 'm15', numeral: 'XV', suit: 'Major', vi: 'Ác Quỷ', en: 'The Devil' },
+      { id: 'm16', numeral: 'XVI', suit: 'Major', vi: 'Tòa Tháp', en: 'The Tower' },
+      { id: 'm17', numeral: 'XVII', suit: 'Major', vi: 'Ngôi Sao', en: 'The Star' },
+      { id: 'm18', numeral: 'XVIII', suit: 'Major', vi: 'Mặt Trăng', en: 'The Moon' },
+      { id: 'm19', numeral: 'XIX', suit: 'Major', vi: 'Mặt Trời', en: 'The Sun' },
+      { id: 'm20', numeral: 'XX', suit: 'Major', vi: 'Phán Xét', en: 'Judgement' },
+      { id: 'm21', numeral: 'XXI', suit: 'Major', vi: 'Thế Giới', en: 'The World' },
+
+      { id: 'w1', numeral: 'A', suit: 'Wands', vi: 'Át Gậy', en: 'Ace of Wands' },
+      { id: 'w2', numeral: '2', suit: 'Wands', vi: 'Hai Gậy', en: 'Two of Wands' },
+      { id: 'w3', numeral: '3', suit: 'Wands', vi: 'Ba Gậy', en: 'Three of Wands' },
+      { id: 'w4', numeral: '4', suit: 'Wands', vi: 'Bốn Gậy', en: 'Four of Wands' },
+      { id: 'w5', numeral: '5', suit: 'Wands', vi: 'Năm Gậy', en: 'Five of Wands' },
+      { id: 'w6', numeral: '6', suit: 'Wands', vi: 'Sáu Gậy', en: 'Six of Wands' },
+      { id: 'w7', numeral: '7', suit: 'Wands', vi: 'Bảy Gậy', en: 'Seven of Wands' },
+      { id: 'w8', numeral: '8', suit: 'Wands', vi: 'Tám Gậy', en: 'Eight of Wands' },
+      { id: 'w9', numeral: '9', suit: 'Wands', vi: 'Chín Gậy', en: 'Nine of Wands' },
+      { id: 'w10', numeral: '10', suit: 'Wands', vi: 'Mười Gậy', en: 'Ten of Wands' },
+      { id: 'w11', numeral: 'P', suit: 'Wands', vi: 'Tiểu Đồng Gậy', en: 'Page of Wands' },
+      { id: 'w12', numeral: 'N', suit: 'Wands', vi: 'Kỵ Sĩ Gậy', en: 'Knight of Wands' },
+      { id: 'w13', numeral: 'Q', suit: 'Wands', vi: 'Hoàng Hậu Gậy', en: 'Queen of Wands' },
+      { id: 'w14', numeral: 'K', suit: 'Wands', vi: 'Vua Gậy', en: 'King of Wands' },
+
+      { id: 'c1', numeral: 'A', suit: 'Cups', vi: 'Át Cốc', en: 'Ace of Cups' },
+      { id: 'c2', numeral: '2', suit: 'Cups', vi: 'Hai Cốc', en: 'Two of Cups' },
+      { id: 'c3', numeral: '3', suit: 'Cups', vi: 'Ba Cốc', en: 'Three of Cups' },
+      { id: 'c4', numeral: '4', suit: 'Cups', vi: 'Bốn Cốc', en: 'Four of Cups' },
+      { id: 'c5', numeral: '5', suit: 'Cups', vi: 'Năm Cốc', en: 'Five of Cups' },
+      { id: 'c6', numeral: '6', suit: 'Cups', vi: 'Sáu Cốc', en: 'Six of Cups' },
+      { id: 'c7', numeral: '7', suit: 'Cups', vi: 'Bảy Cốc', en: 'Seven of Cups' },
+      { id: 'c8', numeral: '8', suit: 'Cups', vi: 'Tám Cốc', en: 'Eight of Cups' },
+      { id: 'c9', numeral: '9', suit: 'Cups', vi: 'Chín Cốc', en: 'Nine of Cups' },
+      { id: 'c10', numeral: '10', suit: 'Cups', vi: 'Mười Cốc', en: 'Ten of Cups' },
+      { id: 'c11', numeral: 'P', suit: 'Cups', vi: 'Tiểu Đồng Cốc', en: 'Page of Cups' },
+      { id: 'c12', numeral: 'N', suit: 'Cups', vi: 'Kỵ Sĩ Cốc', en: 'Knight of Cups' },
+      { id: 'c13', numeral: 'Q', suit: 'Cups', vi: 'Hoàng Hậu Cốc', en: 'Queen of Cups' },
+      { id: 'c14', numeral: 'K', suit: 'Cups', vi: 'Vua Cốc', en: 'King of Cups' },
+
+      { id: 's1', numeral: 'A', suit: 'Swords', vi: 'Át Kiếm', en: 'Ace of Swords' },
+      { id: 's2', numeral: '2', suit: 'Swords', vi: 'Hai Kiếm', en: 'Two of Swords' },
+      { id: 's3', numeral: '3', suit: 'Swords', vi: 'Ba Kiếm', en: 'Three of Swords' },
+      { id: 's4', numeral: '4', suit: 'Swords', vi: 'Bốn Kiếm', en: 'Four of Swords' },
+      { id: 's5', numeral: '5', suit: 'Swords', vi: 'Năm Kiếm', en: 'Five of Swords' },
+      { id: 's6', numeral: '6', suit: 'Swords', vi: 'Sáu Kiếm', en: 'Six of Swords' },
+      { id: 's7', numeral: '7', suit: 'Swords', vi: 'Bảy Kiếm', en: 'Seven of Swords' },
+      { id: 's8', numeral: '8', suit: 'Swords', vi: 'Tám Kiếm', en: 'Eight of Swords' },
+      { id: 's9', numeral: '9', suit: 'Swords', vi: 'Chín Kiếm', en: 'Nine of Swords' },
+      { id: 's10', numeral: '10', suit: 'Swords', vi: 'Mười Kiếm', en: 'Ten of Swords' },
+      { id: 's11', numeral: 'P', suit: 'Swords', vi: 'Tiểu Đồng Kiếm', en: 'Page of Swords' },
+      { id: 's12', numeral: 'N', suit: 'Swords', vi: 'Kỵ Sĩ Kiếm', en: 'Knight of Swords' },
+      { id: 's13', numeral: 'Q', suit: 'Swords', vi: 'Hoàng Hậu Kiếm', en: 'Queen of Swords' },
+      { id: 's14', numeral: 'K', suit: 'Swords', vi: 'Vua Kiếm', en: 'King of Swords' },
+
+      { id: 'p1', numeral: 'A', suit: 'Pentacles', vi: 'Át Tiền', en: 'Ace of Pentacles' },
+      { id: 'p2', numeral: '2', suit: 'Pentacles', vi: 'Hai Tiền', en: 'Two of Pentacles' },
+      { id: 'p3', numeral: '3', suit: 'Pentacles', vi: 'Ba Tiền', en: 'Three of Pentacles' },
+      { id: 'p4', numeral: '4', suit: 'Pentacles', vi: 'Bốn Tiền', en: 'Four of Pentacles' },
+      { id: 'p5', numeral: '5', suit: 'Pentacles', vi: 'Năm Tiền', en: 'Five of Pentacles' },
+      { id: 'p6', numeral: '6', suit: 'Pentacles', vi: 'Sáu Tiền', en: 'Six of Pentacles' },
+      { id: 'p7', numeral: '7', suit: 'Pentacles', vi: 'Bảy Tiền', en: 'Seven of Pentacles' },
+      { id: 'p8', numeral: '8', suit: 'Pentacles', vi: 'Tám Tiền', en: 'Eight of Pentacles' },
+      { id: 'p9', numeral: '9', suit: 'Pentacles', vi: 'Chín Tiền', en: 'Nine of Pentacles' },
+      { id: 'p10', numeral: '10', suit: 'Pentacles', vi: 'Mười Tiền', en: 'Ten of Pentacles' },
+      { id: 'p11', numeral: 'P', suit: 'Pentacles', vi: 'Tiểu Đồng Tiền', en: 'Page of Pentacles' },
+      { id: 'p12', numeral: 'N', suit: 'Pentacles', vi: 'Kỵ Sĩ Tiền', en: 'Knight of Pentacles' },
+      { id: 'p13', numeral: 'Q', suit: 'Pentacles', vi: 'Hoàng Hậu Tiền', en: 'Queen of Pentacles' },
+      { id: 'p14', numeral: 'K', suit: 'Pentacles', vi: 'Vua Tiền', en: 'King of Pentacles' }
+    ];
+
+    function backGeometrySVG(compact = false) {
+      return `
+        <svg viewBox="0 0 120 190" class="w-full h-full opacity-90" fill="none" stroke="#d4af37" stroke-width="${compact ? 1.15 : 1}" stroke-linecap="round">
+          <rect x="8" y="8" width="104" height="174" rx="8" stroke-opacity="0.48"/>
+          <rect x="14" y="14" width="92" height="162" rx="6" stroke-opacity="0.22" stroke-dasharray="2 3"/>
+          <circle cx="60" cy="95" r="34" stroke-opacity="0.65"/>
+          <circle cx="60" cy="95" r="24" stroke-opacity="0.32"/>
+          <polygon points="60,55 88,112 32,112" stroke-opacity="0.5"/>
+          <polygon points="60,135 88,78 32,78" stroke-opacity="0.5"/>
+          <path d="M60 81l3.6 10.4L74 95l-10.4 3.6L60 109l-3.6-10.4L46 95l10.4-3.6z" fill="#f5dca0" fill-opacity="0.88" stroke="none"/>
+          <path d="M60 28a10 10 0 1 0 0 16 8 8 0 1 1 0-16z" fill="#d4af37" fill-opacity="0.6" stroke="none"/>
+          <path d="M60 146a10 10 0 1 1 0 16 8 8 0 1 0 0-16z" fill="#d4af37" fill-opacity="0.6" stroke="none"/>
+        </svg>
+      `;
+    }
+
+    function suitIconSVG(suit, color) {
+      const cls = 'w-16 h-16 sm:w-20 sm:h-20 drop-shadow-[0_0_14px_rgba(245,220,160,0.35)]';
+      if (suit === 'Wands') {
+        return `<svg viewBox="0 0 100 100" class="${cls}" style="color:${color}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M50 12v76"/><path d="M50 28c-10-3-16-10-14-18 8 2 14 10 14 18z"/><path d="M50 48c10-3 16-10 14-18-8 2-14 10-14 18z"/><path d="M50 66c-9-3-14-9-13-16 7 2 13 9 13 16z"/><circle cx="50" cy="12" r="3.5" fill="currentColor"/></svg>`;
+      }
+      if (suit === 'Cups') {
+        return `<svg viewBox="0 0 100 100" class="${cls}" style="color:${color}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M26 24h48v18a24 24 0 0 1-48 0V24z"/><path d="M50 66v20M34 86h32"/><path d="M32 34c6 5 30 5 36 0"/><circle cx="50" cy="15" r="3" fill="currentColor"/></svg>`;
+      }
+      if (suit === 'Swords') {
+        return `<svg viewBox="0 0 100 100" class="${cls}" style="color:${color}" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M50 10l7 58H43l7-58z"/><path d="M32 68h36M50 68v22M42 90h16"/><circle cx="50" cy="90" r="2.5" fill="currentColor"/></svg>`;
+      }
+      if (suit === 'Pentacles') {
+        return `<svg viewBox="0 0 100 100" class="${cls}" style="color:${color}" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><circle cx="50" cy="50" r="32"/><polygon points="50,21 57,41 78,41 61,53 68,74 50,62 32,74 39,53 22,41 43,41"/></svg>`;
+      }
+      return `<svg viewBox="0 0 100 100" class="${cls}" style="color:${color}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><circle cx="50" cy="50" r="32" stroke-opacity="0.55"/><polygon points="50,14 60,40 86,50 60,60 50,86 40,60 14,50 40,40"/><circle cx="50" cy="50" r="9"/></svg>`;
+    }
+
+    // ==================== WEB AUDIO ====================
+    let audioCtx = null;
+
+    function ensureAudio() {
+      if (!audioCtx) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (Ctx) audioCtx = new Ctx();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+    }
+
+    function playRustle(volume = 0.045, duration = 0.07) {
+      if (!state.soundOn) return;
+      ensureAudio();
+      if (!audioCtx) return;
+      const sampleRate = audioCtx.sampleRate;
+      const len = Math.floor(sampleRate * duration);
+      const buffer = audioCtx.createBuffer(1, len, sampleRate);
+      const data = buffer.getChannelData(0);
+      for (let i = 0; i < len; i++) {
+        data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (len * 0.45));
+      }
+      const src = audioCtx.createBufferSource();
+      src.buffer = buffer;
+
+      const filter = audioCtx.createBiquadFilter();
+      filter.type = 'bandpass';
+      filter.frequency.value = 1800 + Math.random() * 900;
+      filter.Q.value = 1.4;
+
+      const gain = audioCtx.createGain();
+      gain.gain.setValueAtTime(volume, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+
+      src.connect(filter).connect(gain).connect(audioCtx.destination);
+      src.start();
+    }
+
+    function playShuffleSound() {
+      if (!state.soundOn) return;
+      for (let i = 0; i < 6; i++) {
+        setTimeout(() => playRustle(0.07, 0.09), i * 85);
+      }
+    }
+
+    function playChime(freq = 587.33) {
+      if (!state.soundOn) return;
+      ensureAudio();
+      if (!audioCtx) return;
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+      osc.frequency.exponentialRampToValueAtTime(freq * 1.5, audioCtx.currentTime + 0.55);
+
+      gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+      gain.gain.linearRampToValueAtTime(0.075, audioCtx.currentTime + 0.03);
+      gain.gain.exponentialRampToValueAtTime(0.0008, audioCtx.currentTime + 0.9);
+
+      osc.connect(gain).connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + 0.92);
+    }
+
+    // ==================== STATE ====================
+    const state = {
+      deckFilter: 'all',
+      pickCount: 3,
+      allowReversed: true,
+      soundOn: false,
+      stage: 'shuffle',
+      shuffleCount: 0,
+      isShuffling: false,
+      currentDeck: [],
+      picked: []
+    };
+
+    function getBaseDeck() {
+      if (state.deckFilter === 'major') return FULL_DECK.filter(c => c.suit === 'Major');
+      if (state.deckFilter === 'minor') return FULL_DECK.filter(c => c.suit !== 'Major');
+      return FULL_DECK;
+    }
+
+    function fisherYates(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    // ==================== NỀN SAO, BỤI TIÊN, RUNE ====================
+    function initStarCanvas() {
+      const canvas = document.getElementById('starCanvas');
+      const ctx = canvas.getContext('2d');
+      let stars = [];
+
+      function resize() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        const count = Math.min(95, Math.floor((canvas.width * canvas.height) / 14000));
+        stars = Array.from({ length: count }, () => ({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 1.6 + 0.35,
+          vx: (Math.random() - 0.5) * 0.14,
+          vy: -Math.random() * 0.16 - 0.04,
+          a: Math.random() * 0.7 + 0.2,
+          phase: Math.random() * Math.PI * 2
+        }));
+      }
+
+      function draw(t) {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        for (const s of stars) {
+          s.x += s.vx;
+          s.y += s.vy;
+          if (s.y < -4) { s.y = canvas.height + 4; s.x = Math.random() * canvas.width; }
+          if (s.x < -4) s.x = canvas.width + 4;
+          if (s.x > canvas.width + 4) s.x = -4;
+
+          const twinkle = 0.65 + 0.35 * Math.sin(t * 0.0012 + s.phase);
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(245, 220, 160, ${(s.a * twinkle).toFixed(3)})`;
+          ctx.fill();
+        }
+        requestAnimationFrame(draw);
+      }
+
+      window.addEventListener('resize', resize);
+      resize();
+      requestAnimationFrame(draw);
+    }
+
+    function initFairyDust() {
+      const container = document.getElementById('fairyDustContainer');
+      for (let i = 0; i < 26; i++) {
+        const dot = document.createElement('div');
+        dot.className = 'fairy-dust';
+        const size = Math.random() * 4 + 2;
+        dot.style.width = `${size}px`;
+        dot.style.height = `${size}px`;
+        dot.style.left = `${Math.random() * 100}vw`;
+        dot.style.top = `${Math.random() * 100}vh`;
+        dot.style.animationDelay = `${Math.random() * 9}s`;
+        dot.style.animationDuration = `${7 + Math.random() * 8}s`;
+        dot.style.opacity = `${0.15 + Math.random() * 0.35}`;
+        container.appendChild(dot);
+      }
+    }
+
+    function initRunes() {
+      const container = document.getElementById('runeContainer');
+      const glyphs = ['ᚠ', 'ᚢ', 'ᚦ', 'ᚨ', 'ᚱ', 'ᚲ', 'ᚷ', 'ᚹ', 'ᚺ', 'ᚾ', 'ᛁ', 'ᛃ', 'ᛇ', 'ᛈ', 'ᛉ', 'ᛊ', 'ᛏ', 'ᛒ', 'ᛖ', 'ᛗ', 'ᛚ', 'ᛜ', 'ᛞ', 'ᛟ'];
+      for (let i = 0; i < 18; i++) {
+        const rune = document.createElement('span');
+        rune.className = 'rune-glyph';
+        rune.textContent = glyphs[Math.floor(Math.random() * glyphs.length)];
+        rune.style.left = `${Math.random() * 100}vw`;
+        rune.style.top = `${Math.random() * 100}vh`;
+        rune.style.fontSize = `${14 + Math.random() * 22}px`;
+        rune.style.animationDelay = `${Math.random() * 8}s`;
+        rune.style.animationDuration = `${6 + Math.random() * 8}s`;
+        container.appendChild(rune);
+      }
+    }
+
+    // ==================== VỆT BỤI ÁNH SÁNG ĐẦU ĐŨA PHÉP ====================
+    function initWandTrail() {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+      const canvas = document.getElementById('wandTrailCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      const colors = [
+        { r: 255, g: 248, b: 220 },
+        { r: 245, g: 220, b: 160 },
+        { r: 212, g: 175, b: 55 },
+        { r: 168, g: 85, b: 247 },
+      ];
+
+      let particles = [];
+      let lastX = 0;
+      let lastY = 0;
+      let animId = null;
+
+      function resize() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+      window.addEventListener('resize', resize);
+      resize();
+
+      function spawnParticle(x, y, burst = false) {
+        const c = colors[Math.floor(Math.random() * colors.length)];
+        const angle = burst ? Math.random() * Math.PI * 2 : (Math.random() * Math.PI) + Math.PI * 0.1;
+        const speed = burst ? (Math.random() * 2.8 + 0.8) : (Math.random() * 0.9 + 0.2);
+
+        particles.push({
+          x,
+          y,
+          vx: Math.cos(angle) * speed * (burst ? 1 : 0.7),
+          vy: burst ? Math.sin(angle) * speed : (Math.random() * 0.6 + 0.4),
+          gravity: burst ? 0.04 : 0.032,
+          size: burst ? (Math.random() * 3.2 + 1.6) : (Math.random() * 2.4 + 1.0),
+          life: 1,
+          decay: burst ? (Math.random() * 0.025 + 0.018) : (Math.random() * 0.024 + 0.016),
+          color: c,
+          isStar: Math.random() < 0.35
+        });
+
+        if (particles.length > 180) {
+          particles.splice(0, particles.length - 180);
+        }
+
+        if (!animId) animId = requestAnimationFrame(render);
+      }
+
+      function drawStar(x, y, r, color, alpha) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.fillStyle = `rgba(${color.r}, ${color.g}, ${color.b}, ${alpha})`;
+        ctx.beginPath();
+        for (let i = 0; i < 4; i++) {
+          ctx.lineTo(0, -r);
+          ctx.lineTo(r * 0.28, -r * 0.28);
+          ctx.rotate(Math.PI / 2);
+        }
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function render() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        for (let i = particles.length - 1; i >= 0; i--) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += p.gravity;
+          p.vx *= 0.985;
+          p.life -= p.decay;
+
+          if (p.life <= 0) {
+            particles.splice(i, 1);
+            continue;
+          }
+
+          const alpha = Math.max(0, p.life);
+          if (p.isStar) {
+            drawStar(p.x, p.y, p.size * 1.9, p.color, alpha);
+          } else {
+            const grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.size * 2.2);
+            grad.addColorStop(0, `rgba(${p.color.r}, ${p.color.g}, ${p.color.b}, ${alpha})`);
+            grad.addColorStop(1, `rgba(${p.color.r}, ${p.color.g}, ${p.color.b}, 0)`);
+            ctx.fillStyle = grad;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.size * 2.2, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        }
+
+        if (particles.length > 0) {
+          animId = requestAnimationFrame(render);
+        } else {
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          animId = null;
+        }
+      }
+
+      window.addEventListener('pointermove', (e) => {
+        if (e.pointerType !== 'mouse') return;
+        const dist = Math.hypot(e.clientX - lastX, e.clientY - lastY);
+        if (dist > 4) {
+          const count = Math.min(3, Math.floor(dist / 10) + 1);
+          for (let i = 0; i < count; i++) {
+            spawnParticle(
+              e.clientX + (Math.random() - 0.5) * 4,
+              e.clientY + (Math.random() - 0.5) * 4,
+              false
+            );
+          }
+          lastX = e.clientX;
+          lastY = e.clientY;
+        }
+      }, { passive: true });
+
+      window.addEventListener('pointerdown', (e) => {
+        if (e.pointerType !== 'mouse') return;
+        for (let i = 0; i < 10; i++) {
+          spawnParticle(e.clientX, e.clientY, true);
+        }
+      }, { passive: true });
+    }
+
+    // ==================== TIỆN ÍCH UI ====================
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastText').textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-3');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => toast.classList.add('opacity-0', 'translate-y-3'), 2300);
+    }
+
+    function updateHUD() {
+      document.querySelectorAll('#hudDeckGroup button').forEach(btn => {
+        const active = btn.dataset.deck === state.deckFilter;
+        btn.className = `hud-chip px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-medium transition-all ${active ? 'bg-gold/25 text-gold-light border border-gold/45' : 'text-parchment/65 hover:text-gold-light border border-transparent'}`;
+      });
+
+      document.querySelectorAll('#hudCountGroup button').forEach(btn => {
+        const active = Number(btn.dataset.count) === state.pickCount;
+        btn.className = `hud-chip px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-medium transition-all ${active ? 'bg-gold/25 text-gold-light border border-gold/45' : 'text-parchment/65 hover:text-gold-light border border-transparent'}`;
+      });
+
+      const revBtn = document.getElementById('btnToggleReversed');
+      document.getElementById('reversedLabel').textContent = `Lá ngược: ${state.allowReversed ? 'Bật' : 'Tắt'}`;
+      revBtn.className = `px-3 py-1.5 rounded-xl border text-xs font-medium transition-all flex items-center gap-1.5 ${state.allowReversed
+        ? 'border-gold/45 bg-gold/15 text-gold-light'
+        : 'border-white/15 bg-velvet-deep/70 text-parchment/55'}`;
+
+      document.getElementById('soundIcon').textContent = state.soundOn ? '🔊' : '🔇';
+      document.getElementById('soundLabel').textContent = `Âm thanh: ${state.soundOn ? 'Bật' : 'Tắt'}`;
+      document.getElementById('deckCountInline').textContent = String(getBaseDeck().length);
+
+      const badgeActive = 'px-2.5 py-1 rounded-full bg-gold/20 text-gold-light border border-gold/45';
+      const badgeIdle = 'px-2.5 py-1 rounded-full border border-transparent text-parchment/40';
+      document.getElementById('step1Badge').className = state.stage === 'shuffle' ? badgeActive : badgeIdle;
+      document.getElementById('step2Badge').className = state.stage === 'fan' ? badgeActive : badgeIdle;
+      document.getElementById('step3Badge').className = state.stage === 'reveal' ? badgeActive : badgeIdle;
+    }
+
+    function updateStageVisibility() {
+      const shuffleStage = document.getElementById('shuffleStage');
+      const fanStage = document.getElementById('fanStage');
+      const pickedSection = document.getElementById('pickedSlotsSection');
+      const revealActions = document.getElementById('revealActions');
+
+      shuffleStage.classList.toggle('hidden', state.stage !== 'shuffle');
+      fanStage.classList.toggle('hidden', state.stage !== 'fan');
+      fanStage.classList.toggle('flex', state.stage === 'fan');
+
+      pickedSection.classList.toggle('hidden', state.stage === 'shuffle');
+      pickedSection.classList.toggle('flex', state.stage !== 'shuffle');
+
+      revealActions.classList.toggle('hidden', state.stage !== 'reveal');
+      revealActions.classList.toggle('flex', state.stage === 'reveal');
+
+      updateHUD();
+    }
+
+    // ==================== GIAI ĐOẠN 1: CHỒNG BÀI XÀO 3D ====================
+    function renderDeckStack() {
+      const stack = document.getElementById('deckStack');
+      const layers = 8;
+      stack.innerHTML = Array.from({ length: layers }, (_, i) => {
+        const wing = i % 2 === 0 ? 'left-wing' : 'right-wing';
+        const offset = (layers - 1 - i) * 1.6;
+        return `
+          <div class="stack-card card-back-art ${wing} p-2"
+            style="transform: translate(${-offset * 0.6}px, ${-offset}px); --delay: ${(i * 0.045).toFixed(3)}s; z-index: ${i};">
+            ${backGeometrySVG()}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function performShuffle() {
+      if (state.isShuffling) return;
+      state.isShuffling = true;
+      state.currentDeck = fisherYates(getBaseDeck());
+      state.shuffleCount++;
+
+      const stack = document.getElementById('deckStack');
+      stack.classList.remove('is-riffle');
+      void stack.offsetWidth;
+      stack.classList.add('is-riffle');
+
+      playShuffleSound();
+      document.getElementById('shuffleCountText').innerHTML =
+        `Đã xào <span class="font-semibold text-gold-light">${state.shuffleCount}</span> lần • Sẵn sàng với <span id="deckCountInline">${getBaseDeck().length}</span> lá`;
+
+      setTimeout(() => {
+        state.isShuffling = false;
+        stack.classList.remove('is-riffle');
+      }, 980);
+    }
+
+    // ==================== GIAI ĐOẠN 2: TRẢI QUẠT 78 LÁ ====================
+    function enterFanStage() {
+      if (state.currentDeck.length !== getBaseDeck().length) {
+        state.currentDeck = fisherYates(getBaseDeck());
+      } else {
+        state.currentDeck = fisherYates(state.currentDeck);
+      }
+      state.picked = [];
+      state.stage = 'fan';
+
+      playShuffleSound();
+      renderFanTrack();
+      renderPickedSlots();
+      updateStageVisibility();
+
+      setTimeout(() => {
+        const wrap = document.getElementById('fanScrollWrap');
+        if (wrap) wrap.scrollLeft = Math.max(0, (wrap.scrollWidth - wrap.clientWidth) / 2);
+      }, 50);
+    }
+
+    function renderFanTrack() {
+      const track = document.getElementById('fanTrack');
+      const total = state.currentDeck.length;
+      const mid = (total - 1) / 2;
+      const maxAngle = total > 40 ? 18 : 14;
+      const maxDrop = total > 40 ? 28 : 18;
+
+      track.innerHTML = state.currentDeck.map((card, i) => {
+        const norm = total > 1 ? (i - mid) / mid : 0;
+        const angle = (norm * maxAngle).toFixed(2);
+        const dropY = (norm * norm * maxDrop).toFixed(1);
+        return `
+          <button type="button" data-idx="${i}"
+            class="fan-card card-back-art p-1.5"
+            style="--arc-r:${angle}deg; --arc-y:${dropY}px; z-index:${i + 1};"
+            aria-label="Chọn lá bài số ${i + 1}">
+            ${backGeometrySVG(true)}
+          </button>
+        `;
+      }).join('');
+
+      let lastHoverTime = 0;
+      track.querySelectorAll('.fan-card').forEach(btn => {
+        btn.addEventListener('mouseenter', () => {
+          const now = Date.now();
+          if (now - lastHoverTime > 65) {
+            playRustle(0.03, 0.055);
+            lastHoverTime = now;
+          }
+        });
+        btn.addEventListener('click', () => {
+          pickCardFromFan(Number(btn.dataset.idx), btn);
+        });
+      });
+    }
+
+    function pickCardFromFan(idx, btnEl) {
+      if (state.stage !== 'fan' || state.picked.length >= state.pickCount) return;
+      const card = state.currentDeck[idx];
+      if (!card || btnEl.classList.contains('is-picked')) return;
+
+      btnEl.classList.add('is-picked');
+      playChime(440 + state.picked.length * 75);
+
+      const labels = POSITION_LABELS[state.pickCount] || POSITION_LABELS[3];
+      state.picked.push({
+        card,
+        isReversed: state.allowReversed ? Math.random() < 0.35 : false,
+        isFlipped: false,
+        isFlipping: false,
+        positionLabel: labels[state.picked.length] || `Lá ${state.picked.length + 1}`
+      });
+
+      renderPickedSlots();
+
+      if (state.picked.length >= state.pickCount) {
+        setTimeout(() => {
+          state.stage = 'reveal';
+          renderPickedSlots();
+          updateStageVisibility();
+          playChime(659.25);
+        }, 480);
+      }
+    }
+
+    // ==================== GIAI ĐOẠN 3: Ô TRẢI BÀI & LẬT THẺ 3D MƯỢT ====================
+    function flipCardAt(i) {
+      const item = state.picked[i];
+      if (!item || item.isFlipped || item.isFlipping) return;
+
+      const btn = document.querySelector(`.picked-card[data-slot="${i}"]`);
+      if (!btn) return;
+
+      item.isFlipping = true;
+      const inner = btn.querySelector('.card-inner');
+
+      const burst = document.createElement('div');
+      burst.className = 'flip-burst';
+      btn.appendChild(burst);
+      setTimeout(() => burst.remove(), 750);
+
+      playChime(523.25 + i * 55);
+
+      if (inner) {
+        inner.classList.add('is-flipping', 'is-sweep');
+        inner.addEventListener('animationend', (ev) => {
+          if (ev.animationName !== 'cardFlipArc') return;
+          item.isFlipping = false;
+          item.isFlipped = true;
+          inner.classList.remove('is-flipping');
+          inner.classList.add('is-flipped');
+          renderPickedSlots();
+          updateRevealButtons();
+        }, { once: true });
+      } else {
+        item.isFlipping = false;
+        item.isFlipped = true;
+        renderPickedSlots();
+        updateRevealButtons();
+      }
+    }
+
+    function renderPickedSlots() {
+      const grid = document.getElementById('pickedSlotsGrid');
+      const labels = POSITION_LABELS[state.pickCount] || POSITION_LABELS[3];
+
+      document.getElementById('pickProgressBadge').textContent = `Đã bốc ${state.picked.length}/${state.pickCount} lá`;
+      const instruction = document.getElementById('stageInstruction');
+      if (state.stage === 'fan') {
+        instruction.textContent = `Chạm vào lá bài trên dải quạt bạn có cảm giác nhất (${state.pickCount - state.picked.length} lá còn lại)`;
+      } else {
+        const flippedCount = state.picked.filter(p => p.isFlipped).length;
+        instruction.textContent = flippedCount < state.pickCount
+          ? 'Chạm vào từng lá bài để lật mở thông điệp, hoặc nhấn "Lật tất cả"'
+          : 'Đã lật đủ bài — nhấn "Tra nghĩa trên Tarot.vn ↗" để xem chi tiết từng lá';
+      }
+
+      if (state.pickCount === 1) {
+        grid.className = 'w-full grid grid-cols-1 max-w-[230px] gap-4 justify-items-center py-2';
+      } else if (state.pickCount === 3) {
+        grid.className = 'w-full grid grid-cols-1 sm:grid-cols-3 max-w-3xl gap-5 sm:gap-7 justify-items-center py-2';
+      } else {
+        grid.className = 'w-full grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 max-w-6xl gap-4 sm:gap-5 justify-items-center py-2';
+      }
+
+      grid.innerHTML = Array.from({ length: state.pickCount }, (_, i) => {
+        const item = state.picked[i];
+        const posLabel = labels[i] || `Lá ${i + 1}`;
+
+        if (!item) {
+          return `
+            <div class="w-full max-w-[205px] flex flex-col items-center gap-2">
+              <span class="text-[11px] uppercase tracking-[0.16em] text-gold-light/65">${posLabel}</span>
+              <div class="w-full aspect-[2/3.35] rounded-2xl border border-dashed border-gold/30 bg-velvet-deep/45 flex items-center justify-center text-xs text-parchment/35">
+                Ô trống ${i + 1}
+              </div>
+            </div>
+          `;
+        }
+
+        const c = item.card;
+        const meta = SUIT_META[c.suit];
+
+        return `
+          <div class="w-full max-w-[215px] flex flex-col items-center gap-2.5 slot-arrived">
+            <div class="text-center">
+              <span class="text-[11px] uppercase tracking-[0.14em] text-gold-light font-medium">${posLabel}</span>
+            </div>
+
+            <button type="button" data-slot="${i}"
+              class="picked-card perspective-1200 w-full aspect-[2/3.35] focus:outline-none cursor-pointer group relative"
+              aria-label="Lật lá ${posLabel}">
+              <div class="card-inner ${item.isFlipped ? 'is-flipped' : ''}">
+                <div class="card-face card-back-art p-2.5 group-hover:border-gold-light transition-colors">
+                  ${backGeometrySVG()}
+                </div>
+
+                <div class="card-face card-front bg-gradient-to-b ${meta.bg} border ${meta.border} ${item.isFlipped ? 'revealed-glow' : ''} p-2.5 flex flex-col justify-between">
+                  <div class="flex items-center justify-between text-[11px] font-display tracking-widest ${meta.text} border-b border-white/15 pb-1">
+                    <span>${c.numeral}</span>
+                    <span class="text-[10px] opacity-85">${meta.vi}</span>
+                  </div>
+
+                  <div class="relative flex-1 my-1.5 rounded-lg overflow-hidden border border-gold/40 bg-velvet-deep/90 shadow-inner flex items-center justify-center ${item.isReversed ? 'rotate-180' : ''}">
+                    <img
+                      src="${getCardImageUrl(c)}"
+                      alt="${c.vi} (${c.en})"
+                      loading="lazy"
+                      class="w-full h-full object-contain p-0.5 transition-opacity duration-300"
+                      onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                    />
+                    <div class="hidden w-full h-full flex items-center justify-center">
+                      ${suitIconSVG(c.suit, meta.accent)}
+                    </div>
+                  </div>
+
+                  <div class="text-center border-t border-white/15 pt-1.5 space-y-0.5">
+                    <div class="font-serif text-base sm:text-lg leading-tight font-semibold ${meta.text}">${c.vi}</div>
+                    <div class="text-[10px] text-parchment/65 italic">${c.en}</div>
+                  </div>
+                </div>
+              </div>
+            </button>
+
+            ${item.isFlipped ? `
+              <div class="flex flex-col items-center gap-1.5 w-full">
+                <span class="text-[10px] px-2.5 py-0.5 rounded-full font-medium ${item.isReversed
+              ? 'bg-amber-500/20 text-amber-200 border border-amber-400/35'
+              : 'bg-emerald-500/20 text-emerald-200 border border-emerald-400/35'
+            }">
+                  ${item.isReversed ? '↻ Lá Ngược (Reversed)' : '↑ Lá Xuôi (Upright)'}
+                </span>
+                <a href="${getCardMeaningUrl(c)}" target="_blank" rel="noopener noreferrer"
+                  class="w-full text-center px-3 py-1.5 rounded-lg border border-gold/35 bg-velvet-deep/80 hover:bg-gold/15 hover:border-gold text-[11px] text-gold-light font-medium transition-all">
+                  Tra nghĩa trên Tarot.vn ↗
+                </a>
+              </div>
+            ` : `<span class="text-[10px] text-parchment/45 italic">Chạm để lật</span>`}
+          </div>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('.picked-card').forEach(btn => {
+        btn.addEventListener('click', () => {
+          flipCardAt(Number(btn.dataset.slot));
+        });
+      });
+
+      updateRevealButtons();
+    }
+
+    function updateRevealButtons() {
+      const anyFlipped = state.picked.some(p => p.isFlipped);
+      const allFlipped = state.picked.length > 0 && state.picked.every(p => p.isFlipped);
+      document.getElementById('btnFlipAll').disabled = allFlipped;
+      document.getElementById('btnFlipAll').classList.toggle('opacity-40', allFlipped);
+      document.getElementById('btnCopyList').disabled = !anyFlipped;
+    }
+
+    function flipAll() {
+      const unflippedIndices = state.picked
+        .map((p, idx) => (!p.isFlipped && !p.isFlipping ? idx : -1))
+        .filter(idx => idx !== -1);
+
+      unflippedIndices.forEach((slotIdx, order) => {
+        setTimeout(() => flipCardAt(slotIdx), order * 150);
+      });
+    }
+
+    function copyPickedList() {
+      const flipped = state.picked.filter(p => p.isFlipped);
+      if (!flipped.length) return;
+      const lines = [
+        `✦ Kết quả rút bài Arcana Tarot (${flipped.length} lá):`,
+        ...flipped.map((p, idx) => `${idx + 1}. ${p.positionLabel}: ${p.card.vi} (${p.card.en}) — ${p.isReversed ? 'Ngược' : 'Xuôi'} (${getCardMeaningUrl(p.card)})`),
+        `Tra cứu tổng hợp: ${TAROT_VN_URL}`
+      ].join('\n');
+
+      const ta = document.createElement('textarea');
+      ta.value = lines;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('Đã sao chép danh sách lá đã bốc');
+      } catch {
+        showToast('Không thể sao chép tự động');
+      } finally {
+        document.body.removeChild(ta);
+      }
+    }
+
+    function resetToShuffle() {
+      state.stage = 'shuffle';
+      state.picked = [];
+      state.shuffleCount = 0;
+      state.currentDeck = fisherYates(getBaseDeck());
+      document.getElementById('shuffleCountText').innerHTML =
+        `Đã xào <span class="font-semibold text-gold-light">0</span> lần • Sẵn sàng với <span id="deckCountInline">${getBaseDeck().length}</span> lá`;
+      updateStageVisibility();
+    }
+
+    // ==================== MODAL DANH SÁCH 78 LÁ ====================
+    const deckListState = { filter: 'all' };
+
+    function renderDeckList() {
+      const grid = document.getElementById('deckListGrid');
+      const countEl = document.getElementById('deckListCount');
+
+      const cards = deckListState.filter === 'all'
+        ? FULL_DECK
+        : FULL_DECK.filter(c => c.suit === deckListState.filter);
+
+      countEl.textContent = `${cards.length} lá`;
+
+      grid.innerHTML = cards.map(c => {
+        const meta = SUIT_META[c.suit];
+        return `
+          <a href="${getCardMeaningUrl(c)}" target="_blank" rel="noopener noreferrer"
+            class="group flex flex-col items-center gap-1.5 p-2 rounded-xl border ${meta.border} bg-gradient-to-b ${meta.bg} hover:border-gold-light hover:shadow-gold transition-all">
+            <div class="w-full aspect-[2/3.35] rounded-lg overflow-hidden border border-gold/30 bg-velvet-deep/90 flex items-center justify-center">
+              <img src="${getCardImageUrl(c)}" alt="${c.vi} (${c.en})" loading="lazy"
+                class="w-full h-full object-contain p-0.5"
+                onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');" />
+              <div class="hidden w-full h-full flex items-center justify-center">
+                ${suitIconSVG(c.suit, meta.accent)}
+              </div>
+            </div>
+            <div class="text-center leading-tight">
+              <div class="text-[11px] font-semibold ${meta.text}">${c.vi}</div>
+              <div class="text-[9px] text-parchment/55 italic">${c.en}</div>
+            </div>
+          </a>
+        `;
+      }).join('');
+
+      document.querySelectorAll('.list-filter-chip').forEach(chip => {
+        chip.classList.toggle('is-active', chip.dataset.listFilter === deckListState.filter);
+      });
+    }
+
+    function openDeckList() {
+      const modal = document.getElementById('deckListModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      renderDeckList();
+      playChime(659.25);
+    }
+
+    function closeDeckList() {
+      const modal = document.getElementById('deckListModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function initDeckListEvents() {
+      document.getElementById('btnDeckList').addEventListener('click', openDeckList);
+      document.getElementById('btnCloseDeckList').addEventListener('click', closeDeckList);
+      document.getElementById('deckListBackdrop').addEventListener('click', closeDeckList);
+
+      document.querySelectorAll('.list-filter-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          deckListState.filter = chip.dataset.listFilter;
+          renderDeckList();
+        });
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeDeckList();
+      });
+    }
+
+    // ==================== KHỞI TẠO SỰ KIỆN ====================
+    function initEvents() {
+      document.querySelectorAll('#hudDeckGroup button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.deckFilter = btn.dataset.deck;
+          resetToShuffle();
+        });
+      });
+
+      document.querySelectorAll('#hudCountGroup button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.pickCount = Number(btn.dataset.count);
+          if (state.stage !== 'shuffle') resetToShuffle();
+          else updateHUD();
+        });
+      });
+
+      document.getElementById('btnToggleReversed').addEventListener('click', () => {
+        state.allowReversed = !state.allowReversed;
+        updateHUD();
+        showToast(`Chế độ lá ngược: ${state.allowReversed ? 'Bật' : 'Tắt'}`);
+      });
+
+      document.getElementById('btnToggleSound').addEventListener('click', () => {
+        state.soundOn = !state.soundOn;
+        if (state.soundOn) {
+          ensureAudio();
+          playChime(587.33);
+        }
+        updateHUD();
+      });
+
+      document.getElementById('deckStack').addEventListener('click', performShuffle);
+      document.getElementById('btnShuffle').addEventListener('click', performShuffle);
+      document.getElementById('btnSpread').addEventListener('click', enterFanStage);
+      document.getElementById('btnBackToShuffle').addEventListener('click', resetToShuffle);
+
+      document.getElementById('btnFlipAll').addEventListener('click', flipAll);
+      document.getElementById('btnCopyList').addEventListener('click', copyPickedList);
+      document.getElementById('btnNewRound').addEventListener('click', resetToShuffle);
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initStarCanvas();
+      initFairyDust();
+      initRunes();
+      initWandTrail();
+      renderDeckStack();
+      state.currentDeck = fisherYates(getBaseDeck());
+      updateStageVisibility();
+      initEvents();
+      initDeckListEvents();
+    });
+  </script>
+</body>
+
+</html>
